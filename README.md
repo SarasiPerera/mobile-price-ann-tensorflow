@@ -38,9 +38,10 @@ The notebook also includes the training curves, confusion matrix and classificat
 │   └── Mobile_Price_Classification.csv
 ├── models/
 │   └── mobile_price_ann.weights.h5
-├── notebook.ipynb
+├── .gitignore
 ├── LICENSE
-└── README.md
+├── README.md
+└── notebook.ipynb
 ```
 
 ## How to run
