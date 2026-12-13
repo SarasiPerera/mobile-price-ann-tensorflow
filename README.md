@@ -27,7 +27,7 @@ A new mobile company wants to estimate the price range of its phones from their 
 
 ## Results
 
-Test accuracy: **XX**
+Test accuracy: **0.6460**
 
 The notebook also includes the training curves, confusion matrix and classification report.
 
