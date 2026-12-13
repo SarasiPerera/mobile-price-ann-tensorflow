@@ -29,7 +29,7 @@ A new mobile company wants to estimate the price range of its phones from their 
 
 Test accuracy: **0.6460**
 
-The notebook also includes the training curves, confusion matrix and classification report.
+The model identifies low-priced phones better (recall 0.71) than high-priced ones (recall 0.58). The notebook also includes the training curves, confusion matrix and classification report.
 
 ## Project structure
 
